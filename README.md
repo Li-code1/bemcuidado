@@ -2,6 +2,7 @@
 
 Landing page responsiva para um serviço de cuidadores de idosos em domicílio, com supervisão de enfermagem. Desenvolvida com HTML, CSS e JavaScript puros, sem frameworks e sem etapa de build.
 
+
 ## Funcionalidades
 
 - Layout responsivo para computador, tablet e celular
@@ -10,6 +11,7 @@ Landing page responsiva para um serviço de cuidadores de idosos em domicílio, 
 - Seleção automática do turno ao clicar em um plano
 - Formulário com validação e máscara de telefone
 - Envio da solicitação como mensagem preenchida no WhatsApp
+- Botão flutuante de WhatsApp
 - Animações de entrada na rolagem e botão de voltar ao topo
 - Recursos de acessibilidade: link para pular ao conteúdo, textos alternativos, foco visível e respeito à preferência de movimento reduzido
 

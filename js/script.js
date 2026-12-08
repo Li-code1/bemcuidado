@@ -1,6 +1,9 @@
 // Troque pelo número real de WhatsApp: 55 + DDD + número, só dígitos
 const WHATSAPP = '5500000000000';
 
+document.querySelector('.zap').href =
+  `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá! Gostaria de saber mais sobre os cuidadores.')}`;
+
 const menu = document.getElementById('menu');
 const menuBtn = document.querySelector('.menu-btn');
 function abrirMenu(abrir) {
